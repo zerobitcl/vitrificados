@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Restauración y vitrificado de pisos en Coquimbo y La Serena. Madera, piedra pizarra, flotante y más. Cotiza por WhatsApp."
+    />
+    <title>Restauración y Vitrificado de Pisos | Coquimbo & La Serena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                gold: "#C9A227",
+                "gold-muted": "#A68520",
+                mustard: "#D4A84B",
+              },
+              whatsapp: "#25D366",
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://ejemplo.local/#business",
+        "name": "Vitrificados — Restauración de Pisos",
+        "description": "Restauración y vitrificado de pisos en Coquimbo y La Serena. Especialistas en madera, piedra pizarra y superficies duras.",
+        "url": "https://ejemplo.local/",
+        "telephone": "+56-9-0000-0000",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Coquimbo"
+          },
+          {
+            "@type": "City",
+            "name": "La Serena"
+          }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "La Serena",
+          "addressRegion": "Coquimbo",
+          "addressCountry": "CL"
+        },
+        "priceRange": "$$",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ]
+      }
+    </script>
+    <style>
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+      }
+      @keyframes whatsapp-pulse {
+        0%,
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
+          transform: scale(1);
+        }
+        50% {
+          box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+          transform: scale(1.03);
+        }
+      }
+      .whatsapp-float {
+        animation: whatsapp-pulse 2s ease-in-out infinite;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-900 text-gray-100 antialiased">
+    <!-- Número WhatsApp: reemplaza WA_NUMBER por tu número internacional sin + -->
+    <script>
+      window.WA_LINK = "https://wa.me/56900000000?text=Hola%2C%20quiero%20cotizar%20restauraci%C3%B3n%20%2F%20vitrificado%20de%20pisos.";
+    </script>
+
+    <header
+      class="fixed top-0 z-50 w-full border-b border-white/10 bg-gray-900/75 backdrop-blur-md"
+      id="site-header"
+    >
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+        <a href="#" class="flex items-center gap-2 text-white" aria-label="Inicio">
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-lg border border-brand-gold/40 bg-black/40 text-brand-gold"
+            aria-hidden="true"
+          >
+            <i class="fa-solid fa-gem text-lg"></i>
+          </span>
+          <span class="hidden text-sm font-semibold tracking-tight sm:block">
+            Vitrificados <span class="text-brand-gold">Coquimbo</span>
+          </span>
+        </a>
+        <nav class="hidden items-center gap-8 text-sm font-medium text-gray-300 md:flex" aria-label="Principal">
+          <a href="#servicios" class="transition hover:text-brand-mustard">Proceso</a>
+          <a href="#superficies" class="transition hover:text-brand-mustard">Superficies</a>
+          <a href="#galeria" class="transition hover:text-brand-mustard">Resultados</a>
+          <a href="#faq" class="transition hover:text-brand-mustard">FAQ</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="#"
+            data-wa
+            class="hidden rounded-full bg-whatsapp px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-whatsapp/25 transition hover:brightness-110 sm:inline-flex sm:items-center sm:gap-2"
+          >
+            <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
+            Cotizar por WhatsApp
+          </a>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-gray-200 md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Abrir menú"
+          >
+            <i class="fa-solid fa-bars text-lg" id="menu-icon-open" aria-hidden="true"></i>
+            <i class="fa-solid fa-xmark hidden text-lg" id="menu-icon-close" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-white/10 bg-gray-900/95 px-4 py-4 backdrop-blur-md md:hidden"
+      >
+        <nav class="flex flex-col gap-3 text-sm font-medium text-gray-200" aria-label="Móvil">
+          <a href="#servicios" class="rounded-lg px-2 py-2 hover:bg-white/5">Proceso</a>
+          <a href="#superficies" class="rounded-lg px-2 py-2 hover:bg-white/5">Superficies</a>
+          <a href="#galeria" class="rounded-lg px-2 py-2 hover:bg-white/5">Resultados</a>
+          <a href="#faq" class="rounded-lg px-2 py-2 hover:bg-white/5">FAQ</a>
+          <a
+            href="#"
+            data-wa
+            class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp px-4 py-3 text-center font-semibold text-white"
+          >
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            Cotizar por WhatsApp
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section
+        class="relative flex min-h-[90vh] items-center justify-center overflow-hidden pt-20"
+        aria-labelledby="hero-title"
+      >
+        <div class="absolute inset-0">
+          <img
+            src="1.png"
+            alt="Piso restaurado y vitrificado con acabado brillante"
+            class="h-full w-full object-cover"
+            width="1920"
+            height="1080"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <div class="absolute inset-0 bg-black/60" aria-hidden="true"></div>
+        </div>
+        <div class="relative z-10 mx-auto max-w-4xl px-4 py-16 text-center sm:px-6">
+          <p
+            class="mb-4 inline-flex items-center gap-2 rounded-full border border-brand-gold/30 bg-black/40 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-brand-mustard"
+          >
+            <i class="fa-solid fa-location-dot text-[10px]" aria-hidden="true"></i>
+            Coquimbo &amp; La Serena
+          </p>
+          <h1 id="hero-title" class="text-balance text-3xl font-extrabold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
+            Restauración y Vitrificado de Pisos en Coquimbo y La Serena.
+          </h1>
+          <p class="mx-auto mt-6 max-w-2xl text-pretty text-base text-gray-200 sm:text-lg md:text-xl">
+            Recuperamos el brillo y la elegancia de tus espacios. Especialistas en madera, piedra pizarra y superficies duras.
+          </p>
+          <div class="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <a
+              href="#"
+              data-wa
+              class="inline-flex w-full items-center justify-center gap-3 rounded-xl bg-whatsapp px-8 py-4 text-base font-bold text-white shadow-xl shadow-whatsapp/30 transition hover:brightness-110 sm:w-auto sm:text-lg"
+            >
+              <i class="fa-brands fa-whatsapp text-2xl" aria-hidden="true"></i>
+              Cotiza tu piso en minutos
+            </a>
+            <a
+              href="#servicios"
+              class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-6 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-brand-gold/50 hover:bg-white/10 sm:w-auto"
+            >
+              Ver cómo trabajamos
+              <i class="fa-solid fa-arrow-down text-xs opacity-70" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust strip -->
+      <section class="border-y border-white/10 bg-black/40 py-4" aria-label="Señales de confianza">
+        <div class="mx-auto flex max-w-6xl flex-col items-stretch justify-between gap-4 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+          <div class="flex flex-1 items-center justify-center gap-3 text-sm text-gray-300">
+            <span class="flex h-9 w-9 items-center justify-center rounded-full border border-brand-gold/25 text-brand-mustard">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            </span>
+            <span class="font-medium">Atención 24 Hrs</span>
+          </div>
+          <div class="hidden h-8 w-px bg-white/10 sm:block" aria-hidden="true"></div>
+          <div class="flex flex-1 items-center justify-center gap-3 text-sm text-gray-300">
+            <span class="flex h-9 w-9 items-center justify-center rounded-full border border-brand-gold/25 text-brand-mustard">
+              <i class="fa-solid fa-box-open" aria-hidden="true"></i>
+            </span>
+            <span class="font-medium">Productos Importados de USA</span>
+          </div>
+          <div class="hidden h-8 w-px bg-white/10 sm:block" aria-hidden="true"></div>
+          <div class="flex flex-1 items-center justify-center gap-3 text-sm text-gray-300">
+            <span class="flex h-9 w-9 items-center justify-center rounded-full border border-brand-gold/25 text-brand-mustard">
+              <i class="fa-solid fa-gears" aria-hidden="true"></i>
+            </span>
+            <span class="font-medium">Maquinaria de Alta Revolución</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proceso -->
+      <section id="servicios" class="scroll-mt-24 border-b border-white/5 py-20 sm:py-24" aria-labelledby="servicios-title">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <h2 id="servicios-title" class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              El proceso que <span class="text-brand-mustard">transforma</span> tu piso
+            </h2>
+            <p class="mt-4 text-gray-400">
+              Tres etapas controladas para un acabado uniforme, duradero y con brillo profesional.
+            </p>
+          </div>
+          <div class="mt-14 grid gap-6 md:grid-cols-3">
+            <article class="rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.06] to-transparent p-8">
+              <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl border border-brand-gold/30 text-brand-gold">
+                <span class="text-lg font-bold">1</span>
+              </div>
+              <h3 class="text-xl font-semibold text-white">Decapado</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-400">Limpieza profunda que remueve residuos, capas viejas y prepara la superficie para un sellado perfecto.</p>
+            </article>
+            <article class="rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.06] to-transparent p-8">
+              <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl border border-brand-gold/30 text-brand-gold">
+                <span class="text-lg font-bold">2</span>
+              </div>
+              <h3 class="text-xl font-semibold text-white">Sellado</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-400">Protección que fija poros y uniforma la base, evitando manchas y alargando la vida útil del acabado.</p>
+            </article>
+            <article class="rounded-2xl border border-white/10 bg-gradient-to-b from-brand-gold/10 to-transparent p-8 ring-1 ring-brand-gold/20">
+              <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl border border-brand-gold/40 bg-brand-gold/10 text-brand-mustard">
+                <span class="text-lg font-bold">3</span>
+              </div>
+              <h3 class="text-xl font-semibold text-white">Vitrificado</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-400">Brillo extremo y sensación premium, con terminación nivel showroom y fácil mantenimiento diario.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Superficies SEO -->
+      <section id="superficies" class="scroll-mt-24 py-20 sm:py-24" aria-labelledby="superficies-title">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <h2 id="superficies-title" class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                Especialistas por tipo de superficie
+              </h2>
+              <p class="mt-3 max-w-xl text-gray-400">
+                Trabajamos según el material: productos, pasadas y acabado afinados para cada sustrato.
+              </p>
+            </div>
+            <a href="#" data-wa class="inline-flex items-center gap-2 text-sm font-semibold text-brand-mustard hover:text-brand-gold">
+              Cotizar según mi piso <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="rounded-2xl border border-brand-gold/20 bg-gray-950/80 p-6 shadow-inner shadow-black/40">
+              <i class="fa-solid fa-tree text-brand-mustard" aria-hidden="true"></i>
+              <h3 class="mt-4 text-lg font-semibold text-white">Madera y Parquet</h3>
+              <p class="mt-2 text-sm text-gray-400">Renovación de vetas, uniformidad de tono y protección contra tráfico intenso.</p>
+            </article>
+            <article class="rounded-2xl border border-brand-gold/20 bg-gray-950/80 p-6 shadow-inner shadow-black/40">
+              <i class="fa-solid fa-mountain text-brand-mustard" aria-hidden="true"></i>
+              <h3 class="mt-4 text-lg font-semibold text-white">Piedra Pizarra</h3>
+              <p class="mt-2 text-sm text-gray-400">Recuperación de textura natural, sellado técnico y brillo controlado según uso.</p>
+            </article>
+            <article class="rounded-2xl border border-brand-gold/20 bg-gray-950/80 p-6 shadow-inner shadow-black/40">
+              <i class="fa-solid fa-layer-group text-brand-mustard" aria-hidden="true"></i>
+              <h3 class="mt-4 text-lg font-semibold text-white">Piso Flotante / Vinílico</h3>
+              <p class="mt-2 text-sm text-gray-400">Tratamientos compatibles con capa de desgaste para revivir sin reemplazar.</p>
+            </article>
+            <article class="rounded-2xl border border-brand-gold/20 bg-gray-950/80 p-6 shadow-inner shadow-black/40">
+              <i class="fa-solid fa-cubes text-brand-mustard" aria-hidden="true"></i>
+              <h3 class="mt-4 text-lg font-semibold text-white">Cemento Afinado</h3>
+              <p class="mt-2 text-sm text-gray-400">Pulido y vitrificado para acabados industriales o residenciales de alto estándar.</p>
+            </article>
+            <article class="rounded-2xl border border-brand-gold/20 bg-gray-950/80 p-6 shadow-inner shadow-black/40 sm:col-span-2 lg:col-span-1">
+              <i class="fa-solid fa-border-all text-brand-mustard" aria-hidden="true"></i>
+              <h3 class="mt-4 text-lg font-semibold text-white">Cerámicas</h3>
+              <p class="mt-2 text-sm text-gray-400">Limpieza de juntas, recuperación del brillo cerámico y sellado anti-manchas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galería -->
+      <section id="galeria" class="scroll-mt-24 border-t border-white/5 bg-black/30 py-20 sm:py-24" aria-labelledby="galeria-title">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <h2 id="galeria-title" class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              Resultados que venden
+            </h2>
+            <p class="mx-auto mt-4 max-w-2xl text-gray-400">
+              Antes y después reales (placeholders). En producción, sustituye por fotos propias en WebP.
+            </p>
+          </div>
+          <div class="mt-12 columns-1 gap-4 space-y-4 sm:columns-2 lg:columns-3">
+            <figure class="break-inside-avoid overflow-hidden rounded-2xl border border-white/10 bg-gray-950">
+              <div class="grid grid-cols-2 divide-x divide-white/10">
+                <img src="https://via.placeholder.com/400x280/333333/888888?text=Antes+1" alt="Piso antes de restauración 1" class="h-full w-full object-cover" width="400" height="280" loading="lazy" decoding="async" />
+                <img src="https://via.placeholder.com/400x280/1a1a1a/C9A227?text=Después+1" alt="Piso después de vitrificado 1" class="h-full w-full object-cover" width="400" height="280" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="border-t border-white/10 px-4 py-3 text-center text-xs font-medium text-gray-400">Madera — brillo recuperado</figcaption>
+            </figure>
+            <figure class="break-inside-avoid overflow-hidden rounded-2xl border border-brand-gold/25 bg-gray-950">
+              <img src="https://via.placeholder.com/600x420/252525/ffffff?text=Detalle+Brillo" alt="Detalle de brillo en piso vitrificado" class="w-full object-cover" width="600" height="420" loading="lazy" decoding="async" />
+              <figcaption class="border-t border-white/10 px-4 py-3 text-center text-xs font-medium text-gray-400">Detalle — acabado espejo</figcaption>
+            </figure>
+            <figure class="break-inside-avoid overflow-hidden rounded-2xl border border-white/10 bg-gray-950">
+              <div class="grid grid-cols-2 divide-x divide-white/10">
+                <img src="https://via.placeholder.com/400x320/444444/aaaaaa?text=Antes+2" alt="Piso antes de restauración 2" class="h-full w-full object-cover" width="400" height="320" loading="lazy" decoding="async" />
+                <img src="https://via.placeholder.com/400x320/111111/D4A84B?text=Después+2" alt="Piso después de vitrificado 2" class="h-full w-full object-cover" width="400" height="320" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="border-t border-white/10 px-4 py-3 text-center text-xs font-medium text-gray-400">Piedra pizarra — sellado profesional</figcaption>
+            </figure>
+            <figure class="break-inside-avoid overflow-hidden rounded-2xl border border-white/10 bg-gray-950">
+              <img src="https://via.placeholder.com/500x680/1f1f1f/eeeeee?text=Proyecto+Vertical" alt="Vista vertical de proyecto de piso" class="w-full object-cover" width="500" height="680" loading="lazy" decoding="async" />
+              <figcaption class="border-t border-white/10 px-4 py-3 text-center text-xs font-medium text-gray-400">Espacio completo — sensación amplia</figcaption>
+            </figure>
+            <figure class="break-inside-avoid overflow-hidden rounded-2xl border border-white/10 bg-gray-950">
+              <div class="grid grid-cols-2 divide-x divide-white/10">
+                <img src="https://via.placeholder.com/400x260/555555/bbbbbb?text=Antes+3" alt="Piso antes de restauración 3" class="h-full w-full object-cover" width="400" height="260" loading="lazy" decoding="async" />
+                <img src="https://via.placeholder.com/400x260/0a0a0a/C9A227?text=Después+3" alt="Piso después de vitrificado 3" class="h-full w-full object-cover" width="400" height="260" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="border-t border-white/10 px-4 py-3 text-center text-xs font-medium text-gray-400">Cemento afinado — look industrial premium</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="scroll-mt-24 py-20 sm:py-24" aria-labelledby="faq-title">
+        <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <h2 id="faq-title" class="text-center text-3xl font-bold text-white sm:text-4xl">Preguntas frecuentes</h2>
+          <p class="mt-3 text-center text-gray-400">Respuestas directas para decidir rápido.</p>
+          <div class="mt-10 space-y-3">
+            <article class="faq-item rounded-xl border border-white/10 bg-white/[0.03]">
+              <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
+                ¿Cuánto demora el servicio según el metraje?
+                <i class="fa-solid fa-chevron-down text-xs text-brand-mustard transition-transform faq-icon" aria-hidden="true"></i>
+              </button>
+              <div class="faq-panel hidden border-t border-white/10 px-5 pb-4 pt-0 text-sm text-gray-400">
+                <p class="pt-3">
+                  Depende del material y estado. Cotizamos por WhatsApp con fotos y medidas aproximadas; en visita técnica confirmamos plazos.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item rounded-xl border border-white/10 bg-white/[0.03]">
+              <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
+                ¿Puedo caminar sobre el piso el mismo día?
+                <i class="fa-solid fa-chevron-down text-xs text-brand-mustard transition-transform faq-icon" aria-hidden="true"></i>
+              </button>
+              <div class="faq-panel hidden border-t border-white/10 px-5 pb-4 pt-0 text-sm text-gray-400">
+                <p class="pt-3">
+                  Hay tiempos de curado según producto y capas. Te indicamos ventanas mínimas de uso al cerrar la propuesta.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item rounded-xl border border-white/10 bg-white/[0.03]">
+              <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white sm:text-base" aria-expanded="false">
+                ¿Trabajan en La Serena y Coquimbo?
+                <i class="fa-solid fa-chevron-down text-xs text-brand-mustard transition-transform faq-icon" aria-hidden="true"></i>
+              </button>
+              <div class="faq-panel hidden border-t border-white/10 px-5 pb-4 pt-0 text-sm text-gray-400">
+                <p class="pt-3">Sí. Coordinamos visitas y proyectos en ambas ciudades y alrededores según disponibilidad.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA final -->
+      <section class="border-t border-brand-gold/20 bg-gradient-to-b from-brand-gold/10 to-gray-900 py-20" aria-labelledby="cta-final-title">
+        <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
+          <h2 id="cta-final-title" class="text-3xl font-extrabold text-white sm:text-4xl">
+            ¿Listo para ver tu piso como nuevo?
+          </h2>
+          <p class="mx-auto mt-4 max-w-xl text-gray-300">
+            Envíanos fotos por WhatsApp y te respondemos con alternativas claras — sin vueltas.
+          </p>
+          <a
+            href="#"
+            data-wa
+            class="mt-8 inline-flex items-center gap-3 rounded-xl bg-whatsapp px-10 py-4 text-base font-bold text-white shadow-xl shadow-whatsapp/35 transition hover:brightness-110"
+          >
+            <i class="fa-brands fa-whatsapp text-2xl" aria-hidden="true"></i>
+            Quiero cotizar ahora
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-black/50 py-12">
+      <div class="mx-auto flex max-w-6xl flex-col gap-10 px-4 sm:flex-row sm:justify-between sm:px-6 lg:px-8">
+        <div>
+          <p class="flex items-center gap-2 font-semibold text-white">
+            <i class="fa-solid fa-gem text-brand-gold" aria-hidden="true"></i>
+            Vitrificados
+          </p>
+          <p class="mt-2 max-w-xs text-sm text-gray-400">Restauración y vitrificado profesional de pisos.</p>
+        </div>
+        <div class="text-sm text-gray-400">
+          <p class="font-semibold text-white">Contacto</p>
+          <ul class="mt-3 space-y-2">
+            <li><a href="#" data-wa class="hover:text-brand-mustard">WhatsApp</a></li>
+            <li>Coquimbo &amp; La Serena, Chile</li>
+          </ul>
+        </div>
+        <div class="text-sm text-gray-400">
+          <p class="font-semibold text-white">Legal</p>
+          <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+            <li><a href="#" class="hover:text-brand-mustard">Política de privacidad</a></li>
+            <li><a href="#" class="hover:text-brand-mustard">Términos del servicio</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mx-auto mt-10 max-w-6xl px-4 text-center text-xs text-gray-500 sm:px-6 lg:px-8">
+        © <span id="year"></span> Vitrificados. Todos los derechos reservados.
+      </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a
+      href="#"
+      id="whatsapp-float"
+      data-wa
+      class="whatsapp-float fixed bottom-6 right-6 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-lg md:bottom-8 md:right-8 md:h-16 md:w-16"
+      aria-label="Abrir WhatsApp para cotizar"
+    >
+      <i class="fa-brands fa-whatsapp text-2xl md:text-3xl" aria-hidden="true"></i>
+    </a>
+
+    <script>
+      (function () {
+        var wa = window.WA_LINK || "https://wa.me/";
+        document.querySelectorAll("[data-wa]").forEach(function (el) {
+          el.setAttribute("href", wa);
+          el.setAttribute("rel", "noopener noreferrer");
+          if (el.getAttribute("target") !== "_blank") el.setAttribute("target", "_blank");
+        });
+
+        var y = document.getElementById("year");
+        if (y) y.textContent = new Date().getFullYear();
+
+        var toggle = document.getElementById("menu-toggle");
+        var menu = document.getElementById("mobile-menu");
+        var iconOpen = document.getElementById("menu-icon-open");
+        var iconClose = document.getElementById("menu-icon-close");
+        if (toggle && menu) {
+          toggle.addEventListener("click", function () {
+            var open = menu.classList.toggle("hidden");
+            toggle.setAttribute("aria-expanded", open ? "false" : "true");
+            toggle.setAttribute("aria-label", open ? "Abrir menú" : "Cerrar menú");
+            if (iconOpen && iconClose) {
+              iconOpen.classList.toggle("hidden", !open);
+              iconClose.classList.toggle("hidden", open);
+            }
+          });
+          menu.querySelectorAll("a").forEach(function (a) {
+            a.addEventListener("click", function () {
+              if (!menu.classList.contains("hidden")) {
+                menu.classList.add("hidden");
+                toggle.setAttribute("aria-expanded", "false");
+                if (iconOpen && iconClose) {
+                  iconOpen.classList.remove("hidden");
+                  iconClose.classList.add("hidden");
+                }
+              }
+            });
+          });
+        }
+
+        document.querySelectorAll(".faq-item").forEach(function (item) {
+          var btn = item.querySelector(".faq-trigger");
+          var panel = item.querySelector(".faq-panel");
+          var icon = item.querySelector(".faq-icon");
+          if (!btn || !panel) return;
+          btn.addEventListener("click", function () {
+            var expanded = btn.getAttribute("aria-expanded") === "true";
+            document.querySelectorAll(".faq-item").forEach(function (other) {
+              var ob = other.querySelector(".faq-trigger");
+              var op = other.querySelector(".faq-panel");
+              var oi = other.querySelector(".faq-icon");
+              if (ob && op) {
+                ob.setAttribute("aria-expanded", "false");
+                op.classList.add("hidden");
+                if (oi) oi.classList.remove("rotate-180");
+              }
+            });
+            if (!expanded) {
+              btn.setAttribute("aria-expanded", "true");
+              panel.classList.remove("hidden");
+              if (icon) icon.classList.add("rotate-180");
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
